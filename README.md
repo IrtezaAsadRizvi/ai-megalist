@@ -428,6 +428,7 @@ Make things - words, images, video, sound.
 | [ZeroTwo](tools/zerotwo.md) | Image hub - access FLUX / Imagen / Ideogram-style outputs and switch models in one app |
 | [Rao Edits](tools/rao_edits.md) | Browser-based text-to-image generation for creator and marketing visuals |
 | [MakeImg](https://makeimg.ai/) | Text-to-image and reference-photo edits across 11 models, with free daily credits |
+| [Pet Tarot Cards](https://pettarotcards.com/) | Custom 78-card tarot deck painted from a photo of your pet |
 
 ### Image editing & object work
 
