@@ -552,7 +552,7 @@ Make things - words, images, video, sound.
 | [PlaceCall](https://voygr.tech/placecall/) | Agent places phone calls to US businesses for bookings or quotes; returns outcome and transcript |
 | [CallForMe](https://callforme.tel) | Paid per call; MCP/REST API phones US and Canada businesses, waits on hold, returns transcripts |
 | [Workforce Wave](https://www.workforcewave.com) | AI voice receptionist for SMBs; answers calls 24/7, books appointments, captures leads |
-| [Genaya](https://www.genaya.com) | AI receptionist for calls, texts and chats, plus scheduling, CRM and invoices for service businesses |
+| [Genaya](https://www.genaya.com) | AI receptionist for calls, texts and chats; scheduling, CRM and invoices for service businesses |
 
 ### Music generation
 
