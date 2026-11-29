@@ -677,6 +677,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [NeverApply](https://neverapply.co) | `Free` tier; job-search agent that tailors your resume and applies with your approval; hosted MCP |
 | [CurlShot](https://curlshot.com) | Screenshot API with hosted MCP: page in, PNG/JPEG/WebP/PDF/video out; 100 free a month |
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
+| [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 
 ### Workflow automation
 
