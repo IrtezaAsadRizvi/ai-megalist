@@ -1948,6 +1948,17 @@
   tier: listed
   last_verified: 2026-11-18
   order: 60
+- name: Genaya
+  url: https://www.genaya.com
+  cluster: create
+  category: voice
+  subcategory: voice-agents
+  best_for: AI receptionist for calls, texts and chats; scheduling, CRM and invoices for service businesses
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-11-28
 - name: Sesame
   url: https://www.sesame.com
   cluster: create
