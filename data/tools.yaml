@@ -1132,6 +1132,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-30
+- name: Doodle to Art
+  url: https://doodletoart.site/
+  cluster: create
+  category: image-generation
+  best_for: Render a hand-drawn composition in a chosen illustration style
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-11-30
 - name: Photoshop Generative Fill
   url: https://www.adobe.com/products/photoshop.html
   cluster: create
