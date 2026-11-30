@@ -895,6 +895,7 @@ For developers building on top of models.
 | [XiuRouter](tools/xiurouter.md) | Hosted multi-model API; Responses, Messages, Chat, Gemini, and tiered pricing |
 | [Respan](tools/respan.md) | Tracing, evals, prompts + gateway across 250+ models |
 | [MartLLM](https://martllm.com) | One OpenAI- and Anthropic-compatible API key for text, image, video and music models |
+| [Atlas Cloud](https://www.atlascloud.ai) | One OpenAI-compatible API key for text, image and video models |
 
 <sub>[⤴ back to top](#top)</sub>
 
