@@ -1109,6 +1109,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: Nor Canvas
+  url: https://norcanvas.com/
+  cluster: create
+  category: image-generation
+  best_for: Infinite canvas for generating and combining images and short videos
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-11-30
 - name: Photoshop Generative Fill
   url: https://www.adobe.com/products/photoshop.html
   cluster: create
