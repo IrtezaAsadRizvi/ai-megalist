@@ -374,6 +374,7 @@ Make things - words, images, video, sound.
 | [ResumeAI](https://withresumeai.com/) | Free ATS resume checker (3/day anonymous, 10/day free) + State of ATS 2026 |
 | [Coda One](https://www.codaone.ai/) | AI detector with no daily limit or signup; also rewriter, grammar checker and humanizer |
 | [Prompt Generator](https://trypromptgenerator.com) | `Free` Writes prompts in each AI tool's syntax (ChatGPT, Claude, Midjourney, Veo); 10/day without an account |
+| [CareerBldr](https://careerbldr.com) | AI resume and cover letter builder that tailors resumes to each job description |
 
 #### Marketing / brand voice / SEO
 | Tool | Best for |

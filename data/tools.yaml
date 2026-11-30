@@ -865,6 +865,18 @@
   tier: listed
   last_verified: 2026-11-18
   order: 90
+- name: CareerBldr
+  url: https://careerbldr.com
+  cluster: create
+  category: writing
+  subcategory: long-form
+  best_for: AI resume and cover letter builder that tailors resumes to each job description
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-11-29
 - name: Midjourney
   url: https://docs.midjourney.com
   cluster: create
