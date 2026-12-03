@@ -4306,6 +4306,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-03
+- name: Vectoree
+  url: https://vectoree.ai
+  cluster: build
+  category: model-apis
+  best_for: OpenAI-compatible gateway plus auth, Postgres and object storage
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-01
 - name: Nomi
   url: https://nomi.ai
   cluster: life
