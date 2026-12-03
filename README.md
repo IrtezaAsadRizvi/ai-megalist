@@ -477,7 +477,7 @@ Make things - words, images, video, sound.
 | [Seedance Now](https://seedancenow.com/) | Seedance, Kling and Wan text/image-to-video in one web app; up to 30s at 1080p |
 | [Rhyvello](https://ai-rap-video-maker.com/) | Paid credits; turns 1–2 photos into a short AI rap video for TikTok/Reels/Shorts |
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
-| [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
+| [Twistavo](https://twistavo.com) | Freemium (1 free image or 1 free 5 s video after signup, then monthly plans from $3.99); replaces 1 to 4 people in a real clip up to 2 min (Scene Recast); 68 video and image models |
 | [RemakeThat](https://remakethat.com) | Remakes a linked winning video with a fresh script and faceless AI creator |
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Text- and image-to-video with Seedance, Kling, Veo and Wan; first clip free |
 
