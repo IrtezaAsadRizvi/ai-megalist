@@ -4284,6 +4284,28 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-30
+- name: Wiro AI
+  url: https://wiro.ai
+  cluster: build
+  category: model-apis
+  best_for: One API for 1,000+ image, video, audio and LLM models, with an MCP server
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-02
+- name: Morse
+  url: https://trymorse.ai/inference
+  cluster: build
+  category: model-apis
+  best_for: Uncensored open-weight models via a private OpenAI-compatible API; zero data retention
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-03
 - name: Vectoree
   url: https://vectoree.ai
   cluster: build

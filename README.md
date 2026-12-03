@@ -897,6 +897,8 @@ For developers building on top of models.
 | [Respan](tools/respan.md) | Tracing, evals, prompts + gateway across 250+ models |
 | [MartLLM](https://martllm.com) | One OpenAI- and Anthropic-compatible API key for text, image, video and music models |
 | [Atlas Cloud](https://www.atlascloud.ai) | One OpenAI-compatible API key for text, image and video models |
+| [Wiro AI](https://wiro.ai) | One API for 1,000+ image, video, audio and LLM models, with an MCP server |
+| [Morse](https://trymorse.ai/inference) | Uncensored open-weight models via a private OpenAI-compatible API; zero data retention |
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
 
 <sub>[⤴ back to top](#top)</sub>
