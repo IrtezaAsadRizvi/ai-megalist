@@ -901,6 +901,7 @@ For developers building on top of models.
 | [Wiro AI](https://wiro.ai) | One API for 1,000+ image, video, audio and LLM models, with an MCP server |
 | [Morse](https://trymorse.ai/inference) | Uncensored open-weight models via a private OpenAI-compatible API; zero data retention |
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
+| [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
 
 <sub>[⤴ back to top](#top)</sub>
 
