@@ -681,6 +681,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [CurlShot](https://curlshot.com) | Screenshot API with hosted MCP: page in, PNG/JPEG/WebP/PDF/video out; 100 free a month |
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
+| [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
 
 ### Workflow automation
 

@@ -2855,6 +2855,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
+- name: MimikFlow
+  url: https://mimikflow.com
+  cluster: work
+  category: agents
+  best_for: AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-04
 - name: n8n
   url: https://docs.n8n.io
   cluster: work
