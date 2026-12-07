@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-355-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-360-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 355 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 360 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -531,6 +531,7 @@ Make things - words, images, video, sound.
 | [CharaVox](tools/charavox.md) | Multilingual character voice generator + cloning (VoxCPM) |
 | [Speechify](tools/speechify.md) | Streaming TTS API (SIMBA 3.5, 48 languages) + voice cloning |
 | [Miragea](https://miragea.ai/) | Voice cloning from a 5–10 s sample; multi-speaker dubbing in 10 languages; free 2,000 chars |
+| [AudioSmith](https://actnow.dev/audiosmith) | Open-source, offline macOS TTS & voice cloning on Apple Silicon |
 
 #### Transcription & speech-to-text
 | Tool | Best for |
@@ -626,6 +627,7 @@ Get the day's work done.
 | :-- | :-- |
 | [Screenpipe](tools/screenpipe.md) | Recall locally captured screen text and audio history; MCP context for AI assistants (source-available) |
 | [AFFiNE](https://affine.pro) | Local-first knowledge base with AI for docs, whiteboards and databases |
+| [Knovum](https://github.com/madebyzan/knovum) | On-device transcription, OCR and cited Q&A over your own notes and files |
 
 #### Email
 | Tool | Best for |
