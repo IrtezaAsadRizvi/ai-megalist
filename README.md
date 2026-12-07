@@ -327,6 +327,7 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | Also listed | Best for |
 | :-- | :-- |
 | [Firecrawl](tools/firecrawl.md) | Search, scrape and crawl the web into clean Markdown for AI agents |
+| [Keenable](https://keenable.ai) | Web search and page fetch for AI agents, with SDKs, a CLI and MCP server |
 
 ### AI browsers & sidebars
 

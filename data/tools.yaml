@@ -519,6 +519,16 @@
   tier: top
   last_verified: 2026-11-18
   order: 100
+- name: Keenable
+  url: https://keenable.ai
+  cluster: think
+  category: ai-search
+  best_for: Web search and page fetch for AI agents, with SDKs, a CLI and MCP server
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-04
 - name: Perplexity Comet
   url: https://www.perplexity.ai/comet
   cluster: think
