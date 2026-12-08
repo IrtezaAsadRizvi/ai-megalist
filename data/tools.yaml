@@ -2091,6 +2091,20 @@
   tier: listed
   last_verified: 2026-11-18
   order: 80
+- name: Plainsay
+  url: https://plainsay.app
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: "`OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3"
+  tags:
+    - freemium
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-08
 - name: CharaVox
   url: https://charavox.com
   cluster: create
