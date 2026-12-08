@@ -1502,6 +1502,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: Kleo AI
+  url: https://kleooai.com
+  cluster: create
+  category: video-generation
+  best_for: Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-08
 - name: Descript
   url: https://help.descript.com
   cluster: create
