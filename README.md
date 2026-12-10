@@ -629,6 +629,7 @@ Get the day's work done.
 | :-- | :-- |
 | [Screenpipe](tools/screenpipe.md) | Recall locally captured screen text and audio history; MCP context for AI assistants (source-available) |
 | [AFFiNE](https://affine.pro) | Local-first knowledge base with AI for docs, whiteboards and databases |
+| [Knovum](https://github.com/madebyzan/knovum) | On-device transcription, OCR and cited Q&A over your own notes and files |
 
 #### Email
 | Tool | Best for |
