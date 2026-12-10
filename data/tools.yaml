@@ -3206,6 +3206,18 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
+- name: TrueDraft CAD
+  url: https://www.truedraftcad.com
+  cluster: work
+  category: design
+  best_for: "`OSS`; traces sketches and PDFs into editable 2D/3D floor plans; exports DXF, PDF, STL"
+  tags:
+    - freemium
+    - oss
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-10
 - name: Julius
   url: https://julius.ai
   cluster: work
