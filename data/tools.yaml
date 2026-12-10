@@ -2158,6 +2158,16 @@
   tier: listed
   last_verified: 2026-11-18
   order: 110
+- name: Name in Tune
+  url: https://nameintune.com/
+  cluster: create
+  category: music
+  best_for: Personalized English song gifts from names and memories, with editable lyrics and paid recordings
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-10
 - name: Suno
   url: https://help.suno.com
   cluster: create
