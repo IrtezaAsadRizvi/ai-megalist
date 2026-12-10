@@ -548,6 +548,7 @@ Make things - words, images, video, sound.
 | [VoiceVibe](https://voicevibe.ai/) | An AI voice assistant you can use anywhere on your computer. |
 | [Yap](https://yapapp.cc) | `Local`; on-device dictation for Mac and Windows that types into any app, including terminals |
 | [Transcribe Video: To The Text](https://video2text.ttt.so) | iPhone app: files, YouTube/Vimeo links or live voice → transcript with speakers, summary, TXT/DOCX export |
+| [Plainsay](https://plainsay.app) | `OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3 |
 
 #### Real-time conversation & voice agents
 | Tool | Best for |
