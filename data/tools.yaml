@@ -4398,6 +4398,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-06
+- name: Atlara
+  url: https://atlara.ai
+  cluster: build
+  category: model-apis
+  best_for: Local-first OpenAI-compatible API; open models on your computer, cloud models on one key
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-12
 - name: Nomi
   url: https://nomi.ai
   cluster: life
