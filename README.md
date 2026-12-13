@@ -736,6 +736,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | [Kite](https://kite.new) | Shared design canvas where AI agents draw editable layers via hosted MCP |
 | [Wavegrain](https://wavegrain.com) | TikTok slideshows and Instagram carousels from your brand and photos; schedules and posts them |
 | [Tweenery](https://tweenery.com) | Chat agent that writes and designs Instagram carousels and TikTok slideshows from an idea |
+| [TrueDraft CAD](https://www.truedraftcad.com) | `OSS`; traces sketches and PDFs into editable 2D/3D floor plans; exports DXF, PDF, STL |
 
 ### Data, analysis & spreadsheets
 
