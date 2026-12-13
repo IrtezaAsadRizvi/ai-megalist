@@ -432,6 +432,7 @@ Make things - words, images, video, sound.
 | [MakeImg](https://makeimg.ai/) | Text-to-image and reference-photo edits across 11 models, with free daily credits |
 | [Pet Tarot Cards](https://pettarotcards.com/) | Custom 78-card tarot deck painted from a photo of your pet |
 | [Nor Canvas](https://norcanvas.com/) | Infinite canvas for generating and combining images and short videos |
+| [FreeAIGenerator.ai](https://freeaigenerator.ai/) | Browser-based free image generator, no sign-up, one image per 30 days |
 
 ### Image editing & object work
 
