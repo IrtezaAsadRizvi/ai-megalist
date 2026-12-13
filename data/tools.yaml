@@ -404,6 +404,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
+- name: EarlyLore
+  url: https://earlylore.com/
+  cluster: think
+  category: research
+  best_for: Evaluate SaaS ideas against competitors using AI, pricing data and traffic estimates
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-14
 - name: You.com
   url: https://you.com
   cluster: think
