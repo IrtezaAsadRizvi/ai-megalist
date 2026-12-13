@@ -652,6 +652,7 @@ Get the day's work done.
 | Also listed | Best for |
 | :-- | :-- |
 | [Tudo](tools/tudo.md) | AI task capture and personal planning |
+| [Chime Scheduler](https://schedule.getchime.co) | Schedules posts to 15 networks from ChatGPT or Claude; free except X posts |
 
 ### Agents & browser automation
 
