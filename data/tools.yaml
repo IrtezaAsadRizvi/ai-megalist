@@ -1744,6 +1744,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: HyperFrames Studio
+  url: https://hyperframes.studio
+  cluster: create
+  category: video-editing
+  best_for: "`Free` HeyGen video editor: edit your clips by asking; captions, transcript cuts, motion graphics"
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-12
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
