@@ -1142,17 +1142,6 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-30
-- name: FreeAIGenerator.ai
-  url: https://freeaigenerator.ai/
-  cluster: create
-  category: image-generation
-  best_for: Browser-based free image generator, no sign-up, one image per 30 days
-  tags:
-    - freemium
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-11
 - name: Photoshop Generative Fill
   url: https://www.adobe.com/products/photoshop.html
   cluster: create
@@ -1755,17 +1744,6 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
-- name: HyperFrames Studio
-  url: https://hyperframes.studio
-  cluster: create
-  category: video-editing
-  best_for: "`Free` HeyGen video editor: edit your clips by asking; captions, transcript cuts, motion graphics"
-  tags:
-    - freemium
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-12
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
@@ -2180,16 +2158,6 @@
   tier: listed
   last_verified: 2026-11-18
   order: 110
-- name: Name in Tune
-  url: https://nameintune.com/
-  cluster: create
-  category: music
-  best_for: Personalized English song gifts from names and memories, with editable lyrics and paid recordings
-  tags: [paid]
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-10
 - name: Suno
   url: https://help.suno.com
   cluster: create
@@ -2589,17 +2557,6 @@
   tier: top
   last_verified: 2026-11-18
   order: 60
-- name: Chime Scheduler
-  url: https://schedule.getchime.co
-  cluster: work
-  category: productivity
-  subcategory: scheduling
-  best_for: Schedules posts to 15 networks from ChatGPT or Claude; free except X posts
-  tags: [freemium]
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-11
 - name: tl;dv
   url: https://tldv.io
   cluster: work
@@ -3249,18 +3206,6 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
-- name: TrueDraft CAD
-  url: https://www.truedraftcad.com
-  cluster: work
-  category: design
-  best_for: "`OSS`; traces sketches and PDFs into editable 2D/3D floor plans; exports DXF, PDF, STL"
-  tags:
-    - freemium
-    - oss
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-10
 - name: Julius
   url: https://julius.ai
   cluster: work
@@ -4453,17 +4398,6 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-06
-- name: Atlara
-  url: https://atlara.ai
-  cluster: build
-  category: model-apis
-  best_for: Local-first OpenAI-compatible API; open models on your computer, cloud models on one key
-  tags:
-    - paid
-  maker_submitted: true
-  added_via: pr
-  tier: listed
-  last_verified: 2026-12-12
 - name: Nomi
   url: https://nomi.ai
   cluster: life
@@ -4722,3 +4656,15 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: kwant
+  url: https://kwant.si
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Free` Self-hosted team of AI bots in one Rust binary; scheduled routines, approval steps"
+  tags:
+    - oss
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-13
