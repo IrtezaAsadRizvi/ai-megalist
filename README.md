@@ -909,6 +909,7 @@ For developers building on top of models.
 | [Morse](https://trymorse.ai/inference) | Uncensored open-weight models via a private OpenAI-compatible API; zero data retention |
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
 | [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
+| [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
 
 <sub>[⤴ back to top](#top)</sub>
 
