@@ -582,6 +582,7 @@ Make things - words, images, video, sound.
 | Also listed | Best for |
 | :-- | :-- |
 | [Is This Song AI](https://isthissongai.app/) | `Free` Estimates whether a track was AI-generated (Suno, Udio, etc.) from a link or upload; 5/day |
+| [Name in Tune](https://nameintune.com/) | Personalized English song gifts from names and memories, with editable lyrics and paid recordings |
 
 ### Stem separation & practice
 
