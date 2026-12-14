@@ -1452,18 +1452,6 @@
   tier: listed
   last_verified: 2026-11-18
   order: 160
-- name: Seedance Now
-  url: https://seedancenow.com/
-  cluster: create
-  category: video-generation
-  best_for: Seedance, Kling and Wan text/image-to-video in one web app; up to 30s at 1080p
-  tags: []
-  maker_submitted: false
-  added_via: pr
-  pr: 68
-  tier: listed
-  last_verified: 2026-11-18
-  order: 170
 - name: Rhyvello
   url: https://ai-rap-video-maker.com/
   cluster: create
@@ -2190,6 +2178,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-10
+- name: Songella
+  url: https://songella.com/
+  cluster: create
+  category: music
+  best_for: Writes lyrics from a short description and sings a full custom song; $2.69 per song
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
 - name: Suno
   url: https://help.suno.com
   cluster: create

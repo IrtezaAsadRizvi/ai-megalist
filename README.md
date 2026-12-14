@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-363-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-368-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 363 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 368 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -476,7 +476,6 @@ Make things - words, images, video, sound.
 | [RefVid](https://refvid.com) | Keeps a product label or face consistent across clips from 1-10 reference photos |
 | [VidGen Studio](https://vidgen.studio/) | Multi-scene stories: plan a 3D storyboard in plain words, render with Veo, Kling or Seedance |
 | [Vidney](https://vidney.ai/) | AI image and video generation from text prompts or uploaded photos. |
-| [Seedance Now](https://seedancenow.com/) | Seedance, Kling and Wan text/image-to-video in one web app; up to 30s at 1080p |
 | [Rhyvello](https://ai-rap-video-maker.com/) | Paid credits; turns 1–2 photos into a short AI rap video for TikTok/Reels/Shorts |
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
 | [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
@@ -583,6 +582,7 @@ Make things - words, images, video, sound.
 | :-- | :-- |
 | [Is This Song AI](https://isthissongai.app/) | `Free` Estimates whether a track was AI-generated (Suno, Udio, etc.) from a link or upload; 5/day |
 | [Name in Tune](https://nameintune.com/) | Personalized English song gifts from names and memories, with editable lyrics and paid recordings |
+| [Songella](https://songella.com/) | Writes lyrics from a short description and sings a full custom song; $2.69 per song |
 
 ### Stem separation & practice
 
