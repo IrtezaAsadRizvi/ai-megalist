@@ -4722,3 +4722,14 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: Health Vietnam
+  url: https://healthvietnam.com/en/ai-agent
+  cluster: think
+  category: research
+  best_for: Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP
+  tags:
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
