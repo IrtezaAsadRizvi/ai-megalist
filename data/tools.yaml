@@ -1766,6 +1766,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-12
+- name: ClipReap
+  url: https://freeaiclipper.com
+  cluster: create
+  category: video-editing
+  best_for: "`Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions"
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-14
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
