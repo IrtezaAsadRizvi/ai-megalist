@@ -3379,6 +3379,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: AutoCat
+  url: https://autocatsol.com/
+  cluster: work
+  category: data
+  best_for: Solana token risk data (RugCheck, authorities, LP lock) for AI agents
+  tags: [free, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-16
 - name: Claude Code
   url: https://www.anthropic.com/claude-code
   cluster: build
