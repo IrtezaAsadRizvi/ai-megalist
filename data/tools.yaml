@@ -3946,6 +3946,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: a7S Builder
+  url: https://builder.a7s.ai
+  cluster: build
+  category: app-builders
+  best_for: "`OSS` `Free` Wish-driven Cloudflare Workers AI app builder with D1, R2, auth, and payments"
+  tags: [free, oss]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-16
 - name: Ollama
   url: https://ollama.com
   cluster: build
