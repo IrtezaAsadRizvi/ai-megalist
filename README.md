@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-363-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-369-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 363 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 369 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -691,6 +691,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 
 ### Workflow automation
 
