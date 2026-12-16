@@ -2943,6 +2943,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-04
+- name: Eventtia MCP
+  url: https://www.eventtia.com/mcp-server/
+  cluster: work
+  category: agents
+  best_for: Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-16
 - name: n8n
   url: https://docs.n8n.io
   cluster: work
