@@ -4722,3 +4722,14 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: GenX.art
+  url: https://genx.art
+  cluster: create
+  category: video-generation
+  best_for: Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
