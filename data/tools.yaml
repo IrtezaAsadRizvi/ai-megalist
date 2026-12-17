@@ -404,6 +404,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
+- name: Alfred Scholar
+  url: https://www.alfredscholar.com
+  cluster: think
+  category: research
+  best_for: Literature review, source-grounded PDF chat and citation-verified LaTeX writing
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
 - name: You.com
   url: https://you.com
   cluster: think
