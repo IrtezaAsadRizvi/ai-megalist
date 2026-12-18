@@ -4464,6 +4464,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-12
+- name: NodeHelix
+  url: https://nodehelix.io
+  cluster: build
+  category: model-apis
+  best_for: OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
 - name: Nomi
   url: https://nomi.ai
   cluster: life
