@@ -3946,6 +3946,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: Krut AI
+  url: https://krut.ai
+  cluster: build
+  category: app-builders
+  best_for: Plain-English prompt to Next.js app with sign-in, Postgres and custom domain
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
 - name: Ollama
   url: https://ollama.com
   cluster: build
