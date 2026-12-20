@@ -4847,6 +4847,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-28
+- name: ReelStyles
+  url: https://reelstyles.com
+  cluster: create
+  category: video-generation
+  best_for: Animated explainers and Shorts your coding agent draws in code, rendered locally
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
 - name: Knovum
   url: https://github.com/madebyzan/knovum
   cluster: work
