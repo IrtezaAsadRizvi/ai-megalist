@@ -309,6 +309,7 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | [Pulse](https://pulsecorp.co) | AI-moderated customer interviews for market research |
 | [DDScore](https://www.ddscore.ai/) | First-pass private-company due diligence using deal documents and public sources |
 | [Frank AI Researcher](https://www.hifrank.ai) | AI-moderated customer voice interviews in 50+ languages, available as an app in ChatGPT |
+| [Alfred Scholar](https://www.alfredscholar.com) | Literature review, source-grounded PDF chat and citation-verified LaTeX writing |
 
 ### AI search engines
 
@@ -481,8 +482,10 @@ Make things - words, images, video, sound.
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
 | [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
 | [RemakeThat](https://remakethat.com) | Remakes a linked winning video with a fresh script and faceless AI creator |
+| [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
 | [Kleo AI](https://kleooai.com) | Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first |
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Text- and image-to-video with Seedance, Kling, Veo and Wan; first clip free |
+| [Magi AI Video Generator](https://magiaivideogenerator.com) | MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs |
 | [GenX.art](https://genx.art) | Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
@@ -515,6 +518,7 @@ Make things - words, images, video, sound.
 | [Valmera](https://valmera.io) | Upload existing footage, describe cuts and captions, then revise the preview by chat |
 | [CutVoke](https://github.com/frankShan001/CutVoke) | `OSS` `Local` `Free` Video editor where AI agents edit the same timeline via MCP |
 | [HyperFrames Studio](https://hyperframes.studio) | `Free` HeyGen video editor: edit your clips by asking; captions, transcript cuts, motion graphics |
+| [ClipReap](https://freeaiclipper.com) | `Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions |
 
 ### Voice & speech
 
@@ -692,6 +696,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 
 ### Workflow automation
 
@@ -738,6 +743,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | [Wavegrain](https://wavegrain.com) | TikTok slideshows and Instagram carousels from your brand and photos; schedules and posts them |
 | [Tweenery](https://tweenery.com) | Chat agent that writes and designs Instagram carousels and TikTok slideshows from an idea |
 | [TrueDraft CAD](https://www.truedraftcad.com) | `OSS`; traces sketches and PDFs into editable 2D/3D floor plans; exports DXF, PDF, STL |
+| [Hang a Masterpiece](https://hangamasterpiece.com) | Picks public-domain paintings, sizes and frames for your wall from a room photo |
 
 ### Data, analysis & spreadsheets
 
@@ -851,6 +857,7 @@ For the people writing software, training models, or shipping products.
 | :-- | :-- |
 | [Massvai](https://massvai.com/) | Prompt to full-stack Next.js + Supabase app with exportable code and one-click Vercel deploy |
 | [PolyDraft](https://polydraft.ai) | AI website builder; free to build, paid to publish |
+| [Krut AI](https://krut.ai) | Plain-English prompt to Next.js app with sign-in, Postgres and custom domain |
 
 ### Local & open-source model runners
 
@@ -912,9 +919,13 @@ For developers building on top of models.
 | [Atlas Cloud](https://www.atlascloud.ai) | One OpenAI-compatible API key for text, image and video models |
 | [Wiro AI](https://wiro.ai) | One API for 1,000+ image, video, audio and LLM models, with an MCP server |
 | [Morse](https://trymorse.ai/inference) | Uncensored open-weight models via a private OpenAI-compatible API; zero data retention |
+| [RawModels](https://www.rawmodels.ai/) | Use GLM Raw or DeepSeek Flash in Claude Code with separate cached input pricing |
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
 | [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
+| [Agnost AI](https://agnost.ai) | Evals for production AI agents, judged on real conversations and run in CI |
+| [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
+| [NodeHelix](https://nodehelix.io) | OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS |
 
 <sub>[⤴ back to top](#top)</sub>
 
