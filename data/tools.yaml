@@ -4431,6 +4431,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-03
+- name: RawModels
+  url: https://www.rawmodels.ai/
+  cluster: build
+  category: model-apis
+  best_for: Use GLM Raw or DeepSeek Flash in Claude Code with separate cached input pricing
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
 - name: Vectoree
   url: https://vectoree.ai
   cluster: build

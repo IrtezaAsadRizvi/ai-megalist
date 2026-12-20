@@ -911,6 +911,7 @@ For developers building on top of models.
 | [Atlas Cloud](https://www.atlascloud.ai) | One OpenAI-compatible API key for text, image and video models |
 | [Wiro AI](https://wiro.ai) | One API for 1,000+ image, video, audio and LLM models, with an MCP server |
 | [Morse](https://trymorse.ai/inference) | Uncensored open-weight models via a private OpenAI-compatible API; zero data retention |
+| [RawModels](https://www.rawmodels.ai/) | Use GLM Raw or DeepSeek Flash in Claude Code with separate cached input pricing |
 | [Vectoree](https://vectoree.ai) | OpenAI-compatible gateway plus auth, Postgres and object storage |
 | [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
