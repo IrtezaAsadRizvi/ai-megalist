@@ -1172,6 +1172,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-30
+- name: FreeAIGenerator.ai
+  url: https://freeaigenerator.ai/
+  cluster: create
+  category: image-generation
+  best_for: Browser-based free image generator, no sign-up, one image per 30 days
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-11
 - name: Photoshop Generative Fill
   url: https://www.adobe.com/products/photoshop.html
   cluster: create
@@ -2221,6 +2232,16 @@
   tier: listed
   last_verified: 2026-11-18
   order: 110
+- name: Name in Tune
+  url: https://nameintune.com/
+  cluster: create
+  category: music
+  best_for: Personalized English song gifts from names and memories, with editable lyrics and paid recordings
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-10
 - name: Suno
   url: https://help.suno.com
   cluster: create
@@ -2620,6 +2641,17 @@
   tier: top
   last_verified: 2026-11-18
   order: 60
+- name: Chime Scheduler
+  url: https://schedule.getchime.co
+  cluster: work
+  category: productivity
+  subcategory: scheduling
+  best_for: Schedules posts to 15 networks from ChatGPT or Claude; free except X posts
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-11
 - name: tl;dv
   url: https://tldv.io
   cluster: work
