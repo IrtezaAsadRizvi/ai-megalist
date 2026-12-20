@@ -1523,6 +1523,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: SpokesX
+  url: https://www.spokesx.com
+  cluster: create
+  category: video-generation
+  best_for: AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
 - name: Kleo AI
   url: https://kleooai.com
   cluster: create
