@@ -435,6 +435,7 @@ Make things - words, images, video, sound.
 | [MakeImg](https://makeimg.ai/) | Text-to-image and reference-photo edits across 11 models, with free daily credits |
 | [Pet Tarot Cards](https://pettarotcards.com/) | Custom 78-card tarot deck painted from a photo of your pet |
 | [Nor Canvas](https://norcanvas.com/) | Infinite canvas for generating and combining images and short videos |
+| [FreeAIGenerator.ai](https://freeaigenerator.ai/) | Browser-based free image generator, no sign-up, one image per 30 days |
 
 ### Image editing & object work
 
@@ -589,6 +590,7 @@ Make things - words, images, video, sound.
 | Also listed | Best for |
 | :-- | :-- |
 | [Is This Song AI](https://isthissongai.app/) | `Free` Estimates whether a track was AI-generated (Suno, Udio, etc.) from a link or upload; 5/day |
+| [Name in Tune](https://nameintune.com/) | Personalized English song gifts from names and memories, with editable lyrics and paid recordings |
 
 ### Stem separation & practice
 
@@ -660,6 +662,7 @@ Get the day's work done.
 | Also listed | Best for |
 | :-- | :-- |
 | [Tudo](tools/tudo.md) | AI task capture and personal planning |
+| [Chime Scheduler](https://schedule.getchime.co) | Schedules posts to 15 networks from ChatGPT or Claude; free except X posts |
 
 ### Agents & browser automation
 
