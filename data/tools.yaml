@@ -2964,6 +2964,19 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-04
+- name: ClickHouse Loom
+  url: https://github.com/ClickHouse/loom
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes"
+  tags:
+    - free
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
 - name: n8n
   url: https://docs.n8n.io
   cluster: work

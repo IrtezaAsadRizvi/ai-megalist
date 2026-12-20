@@ -694,6 +694,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
+| [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 
 ### Workflow automation
 
