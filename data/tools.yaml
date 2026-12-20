@@ -4464,6 +4464,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-12
+- name: Agnost AI
+  url: https://agnost.ai
+  cluster: build
+  category: model-apis
+  best_for: Evals for production AI agents, judged on real conversations and run in CI
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
 - name: Nomi
   url: https://nomi.ai
   cluster: life
