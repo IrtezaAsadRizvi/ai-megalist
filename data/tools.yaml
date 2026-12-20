@@ -3465,6 +3465,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: AION
+  url: https://github.com/ztxtech/aion
+  cluster: work
+  category: data
+  best_for: Automated time-series forecasting experiments with paired validation and auditable results
+  tags: [free, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
 - name: Claude Code
   url: https://www.anthropic.com/claude-code
   cluster: build
