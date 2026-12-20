@@ -3295,6 +3295,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-10
+- name: Hang a Masterpiece
+  url: https://hangamasterpiece.com
+  cluster: work
+  category: design
+  best_for: Picks public-domain paintings, sizes and frames for your wall from a room photo
+  tags:
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
 - name: Julius
   url: https://julius.ai
   cluster: work

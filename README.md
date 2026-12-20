@@ -741,6 +741,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | [Wavegrain](https://wavegrain.com) | TikTok slideshows and Instagram carousels from your brand and photos; schedules and posts them |
 | [Tweenery](https://tweenery.com) | Chat agent that writes and designs Instagram carousels and TikTok slideshows from an idea |
 | [TrueDraft CAD](https://www.truedraftcad.com) | `OSS`; traces sketches and PDFs into editable 2D/3D floor plans; exports DXF, PDF, STL |
+| [Hang a Masterpiece](https://hangamasterpiece.com) | Picks public-domain paintings, sizes and frames for your wall from a room photo |
 
 ### Data, analysis & spreadsheets
 
