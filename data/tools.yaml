@@ -4929,3 +4929,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-15
+
+- name: kwant
+  url: https://kwant.si
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Free` Self-hosted team of AI bots in one Rust binary; scheduled routines, approval steps"
+  tags:
+    - oss
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-13

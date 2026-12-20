@@ -701,6 +701,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 | [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants |
+| [kwant](https://kwant.si) | `OSS` `Free` Self-hosted team of AI bots in one Rust binary; scheduled routines, approval steps |
 
 ### Workflow automation
 
