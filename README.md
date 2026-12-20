@@ -924,6 +924,7 @@ For developers building on top of models.
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
 | [Agnost AI](https://agnost.ai) | Evals for production AI agents, judged on real conversations and run in CI |
 | [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
+| [NodeHelix](https://nodehelix.io) | OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS |
 
 <sub>[⤴ back to top](#top)</sub>
 
