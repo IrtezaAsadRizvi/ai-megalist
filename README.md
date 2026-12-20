@@ -485,6 +485,7 @@ Make things - words, images, video, sound.
 | [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
 | [Kleo AI](https://kleooai.com) | Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first |
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Text- and image-to-video with Seedance, Kling, Veo and Wan; first clip free |
+| [Magi AI Video Generator](https://magiaivideogenerator.com) | MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
 
