@@ -310,6 +310,7 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | [DDScore](https://www.ddscore.ai/) | First-pass private-company due diligence using deal documents and public sources |
 | [Frank AI Researcher](https://www.hifrank.ai) | AI-moderated customer voice interviews in 50+ languages, available as an app in ChatGPT |
 | [Alfred Scholar](https://www.alfredscholar.com) | Literature review, source-grounded PDF chat and citation-verified LaTeX writing |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP |
 
 ### AI search engines
 
