@@ -923,6 +923,7 @@ For developers building on top of models.
 | [Giky API](https://gikyapi.com/) | Prepaid text- and image-to-video jobs with asynchronous REST polling and public model pricing |
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
 | [Agnost AI](https://agnost.ai) | Evals for production AI agents, judged on real conversations and run in CI |
+| [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
 
 <sub>[⤴ back to top](#top)</sub>
 
