@@ -539,6 +539,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-04
+- name: Shortlist SaaS
+  url: https://shortlistsaas.com
+  cluster: think
+  category: ai-search
+  best_for: Describe a software need; get SaaS products ranked by an AI fit score
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-13
 - name: Perplexity Comet
   url: https://www.perplexity.ai/comet
   cluster: think
