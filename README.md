@@ -850,6 +850,7 @@ For the people writing software, training models, or shipping products.
 | :-- | :-- |
 | [Massvai](https://massvai.com/) | Prompt to full-stack Next.js + Supabase app with exportable code and one-click Vercel deploy |
 | [PolyDraft](https://polydraft.ai) | AI website builder; free to build, paid to publish |
+| [Krut AI](https://krut.ai) | Plain-English prompt to Next.js app with sign-in, Postgres and custom domain |
 
 ### Local & open-source model runners
 
