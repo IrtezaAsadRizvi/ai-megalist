@@ -4929,3 +4929,13 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-15
+- name: FinHot
+  url: https://finhot.wangdada8208.xyz/en
+  cluster: think
+  category: research
+  best_for: Bilingual EN/ZH financial news summaries, daily briefings, RSS, REST API, and read-only MCP
+  tags: [free]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
