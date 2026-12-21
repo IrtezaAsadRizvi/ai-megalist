@@ -4052,6 +4052,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-16
+- name: Seele AI
+  url: https://www.seeles.ai/
+  cluster: build
+  category: app-builders
+  best_for: Build games from prompts and playtest changes to controls and levels in the browser
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Ollama
   url: https://ollama.com
   cluster: build
