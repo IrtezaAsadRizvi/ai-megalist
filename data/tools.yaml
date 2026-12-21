@@ -4882,6 +4882,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: Enhanciar
+  url: https://enhanciar.in
+  cluster: work
+  category: productivity
+  subcategory: notes
+  best_for: Answers from your team's Slack, Gmail, Notion and Drive with sources; drafts follow-ups for approval
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Magi AI Video Generator
   url: https://magiaivideogenerator.com
   cluster: create
