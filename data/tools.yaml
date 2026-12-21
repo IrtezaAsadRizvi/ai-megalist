@@ -1382,6 +1382,17 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+- name: Maestro
+  url: https://studio.acedata.cloud/maestro
+  cluster: create
+  category: video-generation
+  best_for: Make narrated drafts from product briefs and revise by original task ID
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Hailuo (MiniMax)
   url: https://hailuoai.com
   cluster: create
