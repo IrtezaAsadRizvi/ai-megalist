@@ -4613,6 +4613,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-18
+- name: Hopscotch
+  url: https://hopscotchlabs.ai
+  cluster: build
+  category: model-apis
+  best_for: OpenAI-compatible LLM router; 500+ models from many providers on one API key
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Nomi
   url: https://nomi.ai
   cluster: life
