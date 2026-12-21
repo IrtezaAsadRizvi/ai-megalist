@@ -2691,6 +2691,17 @@
   tier: top
   last_verified: 2026-11-18
   order: 90
+- name: Dutify Hub
+  url: https://hub.dutify.ai
+  cluster: work
+  category: productivity
+  subcategory: meeting-notes
+  best_for: Records calls from desktop or phone apps; optional on-device mode
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: ChatGPT Operator / Agent
   url: https://openai.com/index/introducing-operator
   cluster: work
