@@ -1818,6 +1818,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-14
+- name: VideoTranslator.org
+  url: https://videotranslator.org
+  cluster: create
+  category: video-editing
+  best_for: "Translate and dub videos up to 2 hours across 31 languages; pay-as-you-go from $2"
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
