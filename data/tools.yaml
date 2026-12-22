@@ -4602,6 +4602,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-20
+- name: MixAI
+  url: https://imixai.xyz
+  cluster: build
+  category: model-apis
+  best_for: Compare group pricing for each model before calling its OpenAI-compatible endpoint
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: NodeHelix
   url: https://nodehelix.io
   cluster: build
