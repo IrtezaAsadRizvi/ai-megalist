@@ -4905,6 +4905,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-17
+- name: MakeAIVideo
+  url: https://makeaivideo.ai
+  cluster: create
+  category: video-generation
+  best_for: Agents make finished videos over MCP, with script, voiceover, captions and music; auto-posts to socials
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 
 - name: Outrun
   url: https://outrun.to
