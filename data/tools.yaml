@@ -3860,6 +3860,19 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+- name: Superagent
+  url: https://superagent.computer
+  cluster: build
+  category: coding
+  subcategory: terminal-agents
+  best_for: "`OSS` desktop app running Claude Code, Codex and Antigravity in parallel git worktrees"
+  tags:
+    - free
+    - oss
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: Cline
   url: https://cline.bot
   cluster: build
