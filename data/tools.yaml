@@ -2190,6 +2190,19 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-08
+- name: cv.cm Speech to Text
+  url: https://cv.cm/en/speech-to-text/
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: "`Free` `Local`; in-browser Whisper for audio or video files; exports TXT, SRT, VTT"
+  tags:
+    - free
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: CharaVox
   url: https://charavox.com
   cluster: create
