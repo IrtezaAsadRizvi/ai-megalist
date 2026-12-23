@@ -3128,6 +3128,16 @@
   tier: top
   last_verified: 2026-11-18
   order: 90
+- name: Taskade
+  url: https://www.taskade.com
+  cluster: work
+  category: workflow-automation
+  best_for: Workspace for projects, AI agents and automations; builds a running app from one prompt
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-23
 - name: Figma + Figma Make
   url: https://www.figma.com
   cluster: work
