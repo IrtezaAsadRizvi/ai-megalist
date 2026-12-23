@@ -4929,3 +4929,15 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-15
+
+- name: Fruit AI Relay
+  url: https://www.cscxigua.com
+  cluster: build
+  category: model-apis
+  best_for: Pay-as-you-go API relay; one key for Claude, GPT, Gemini and DeepSeek, OpenAI- and Anthropic-compatible
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
