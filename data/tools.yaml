@@ -4503,7 +4503,7 @@
   maker_submitted: true
   added_via: pr
   tier: listed
-  last_verified: 2026-11-26
+  last_verified: 2026-12-23
 - name: Atlas Cloud
   url: https://www.atlascloud.ai
   cluster: build
