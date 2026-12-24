@@ -3018,6 +3018,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-16
+- name: Memory Cloud
+  url: https://www.memcloud.app
+  cluster: work
+  category: agents
+  best_for: Shared cloud memory across Claude Code, Codex, Cursor and other coding agents via MCP
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-24
 - name: n8n
   url: https://docs.n8n.io
   cluster: work
