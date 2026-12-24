@@ -1818,6 +1818,18 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-14
+- name: Karaoke Captions
+  url: https://karaokecaptions.com
+  cluster: create
+  category: video-editing
+  best_for: "`Local` `Free` Animated word-by-word captions made in the browser; video never uploaded"
+  tags:
+    - freemium
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
