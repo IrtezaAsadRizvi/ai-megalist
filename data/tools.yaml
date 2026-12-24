@@ -1818,6 +1818,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-14
+- name: Marly Studio
+  url: https://marly.studio/
+  cluster: create
+  category: video-editing
+  best_for: Finds stream highlights with reasons and exports captioned vertical clips
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
