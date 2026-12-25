@@ -2872,6 +2872,19 @@
   tier: listed
   last_verified: 2026-11-18
   order: 160
+- name: Superaligned
+  url: https://github.com/superaligned-to/superaligned
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` one memory shared by Claude Code, Codex, Cursor, and other AI tools"
+  tags:
+    - freemium
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
 - name: Mnemoverse
   url: https://mnemoverse.com
   cluster: work
