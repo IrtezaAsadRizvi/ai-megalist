@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-369-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-388-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 369 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 388 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -310,8 +310,8 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | [DDScore](https://www.ddscore.ai/) | First-pass private-company due diligence using deal documents and public sources |
 | [Frank AI Researcher](https://www.hifrank.ai) | AI-moderated customer voice interviews in 50+ languages, available as an app in ChatGPT |
 | [Alfred Scholar](https://www.alfredscholar.com) | Literature review, source-grounded PDF chat and citation-verified LaTeX writing |
-| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP |
 | [EarlyLore](https://earlylore.com/) | Evaluate SaaS ideas against competitors using AI, pricing data and traffic estimates |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP |
 
 ### AI search engines
 
@@ -331,6 +331,7 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | :-- | :-- |
 | [Firecrawl](tools/firecrawl.md) | Search, scrape and crawl the web into clean Markdown for AI agents |
 | [Keenable](https://keenable.ai) | Web search and page fetch for AI agents, with SDKs, a CLI and MCP server |
+| [Shortlist SaaS](https://shortlistsaas.com) | Describe a software need; get SaaS products ranked by an AI fit score |
 
 ### AI browsers & sidebars
 
@@ -487,9 +488,9 @@ Make things - words, images, video, sound.
 | [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
 | [Kleo AI](https://kleooai.com) | Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first |
 | [Seedance AI Video Generator](https://www.seeddance.io/) | Text- and image-to-video with Seedance, Kling, Veo and Wan; first clip free |
+| [ReelStyles](https://reelstyles.com) | Animated explainers and Shorts your coding agent draws in code, rendered locally |
 | [Magi AI Video Generator](https://magiaivideogenerator.com) | MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs |
 | [GenX.art](https://genx.art) | Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs |
-| [ReelStyles](https://reelstyles.com) | Animated explainers and Shorts your coding agent draws in code, rendered locally |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
 
@@ -697,6 +698,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [NeverApply](https://neverapply.co) | `Free` tier; job-search agent that tailors your resume and applies with your approval; hosted MCP |
 | [CurlShot](https://curlshot.com) | Screenshot API with hosted MCP: page in, PNG/JPEG/WebP/PDF/video out; 100 free a month |
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
+| [Superaligned](https://github.com/superaligned-to/superaligned) | `OSS` `Local` one memory shared by Claude Code, Codex, Cursor, and other AI tools |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
