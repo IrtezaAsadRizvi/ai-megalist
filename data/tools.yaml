@@ -3860,6 +3860,20 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+- name: Vesper
+  url: https://github.com/Kernel-Hunter/vesper
+  cluster: build
+  category: coding
+  subcategory: terminal-agents
+  best_for: "`OSS` coding agent for terminal and desktop; diff approval, your API key or local models"
+  tags:
+    - free
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
 - name: Cline
   url: https://cline.bot
   cluster: build
