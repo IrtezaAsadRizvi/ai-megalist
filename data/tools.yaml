@@ -1818,6 +1818,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-14
+- name: ViralMint
+  url: https://viralmint.net
+  cluster: create
+  category: video-editing
+  best_for: Cuts long videos into captioned shorts on desktop; makes narrated videos from scripts; prepaid
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
