@@ -4905,6 +4905,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-17
+- name: Movoa
+  url: https://movoa.ai/
+  cluster: create
+  category: video-generation
+  best_for: Unlimited AI video generator with sound, multi-take paid plans, and hosted MCP server
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
 
 - name: Outrun
   url: https://outrun.to
