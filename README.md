@@ -962,6 +962,7 @@ For developers building on top of models.
 | [Hopscotch](https://hopscotchlabs.ai) | OpenAI-compatible LLM router; 500+ models from many providers on one API key |
 | [Outrun](https://outrun.to) | Prepaid OpenAI-compatible API, one key for 100+ text, image and video models |
 | [QCode](https://qcode.cc) | Independent API service for Claude Code, Codex CLI and Gemini CLI |
+| [Fruit AI Relay](https://www.cscxigua.com) | Pay-as-you-go API relay; one key for Claude, GPT, Gemini and DeepSeek, OpenAI- and Anthropic-compatible |
 
 <sub>[⤴ back to top](#top)</sub>
 
