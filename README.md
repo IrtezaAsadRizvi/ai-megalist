@@ -486,6 +486,7 @@ Make things - words, images, video, sound.
 | [Rhyvello](https://ai-rap-video-maker.com/) | Paid credits; turns 1–2 photos into a short AI rap video for TikTok/Reels/Shorts |
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
 | [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
+| [Maestro](https://studio.acedata.cloud/maestro) | Make narrated drafts from product briefs and revise by original task ID |
 | [RemakeThat](https://remakethat.com) | Remakes a linked winning video with a fresh script and faceless AI creator |
 | [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
 | [Kleo AI](https://kleooai.com) | Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first |
