@@ -728,6 +728,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | Also listed | Best for |
 | :-- | :-- |
 | [Xquik](tools/xquik.md) | X data API, MCP, webhooks, and agent workflows |
+| [Taskade](https://www.taskade.com) | Workspace for projects, AI agents and automations; builds a running app from one prompt |
 
 ### Design (UI/UX, graphics, presentations)
 
