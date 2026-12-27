@@ -572,6 +572,7 @@ Make things - words, images, video, sound.
 | [Transcribe Video: To The Text](https://video2text.ttt.so) | iPhone app: files, YouTube/Vimeo links or live voice → transcript with speakers, summary, TXT/DOCX export |
 | [Plainsay](https://plainsay.app) | `OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3 |
 | [Arcmira](https://arcmira.com) | YouTube transcript search and monitoring for AI agents via API or MCP |
+| [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) | `Free` `Local`; in-browser Whisper for audio or video files; exports TXT, SRT, VTT |
 
 #### Real-time conversation & voice agents
 | Tool | Best for |
