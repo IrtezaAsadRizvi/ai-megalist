@@ -729,6 +729,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 | [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants |
 | [Memory Cloud](https://www.memcloud.app) | Shared cloud memory across Claude Code, Codex, Cursor and other coding agents via MCP |
+| [kwant](https://kwant.si) | `OSS` `Free` Self-hosted team of AI bots in one Rust binary; scheduled routines, approval steps |
 
 ### Workflow automation
 
