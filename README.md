@@ -783,6 +783,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | Also listed | Best for |
 | :-- | :-- |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | Multi-market quant stock screener, Purged Walk-Forward evaluator, and read-only MCP server |
+| [AION](https://github.com/ztxtech/aion) | Automated time-series forecasting experiments with paired validation and auditable results |
 
 <sub>[⤴ back to top](#top)</sub>
 
