@@ -1294,6 +1294,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: OVOV AI
+  url: https://ovov.ai/
+  cluster: create
+  category: image-editing
+  best_for: Separate a subject from a reconstructed background and export layered PSD or individual PNGs
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
 - name: Veo 3.1 (Google)
   url: https://deepmind.google/technologies/veo
   cluster: create
