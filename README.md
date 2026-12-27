@@ -458,6 +458,7 @@ Make things - words, images, video, sound.
 | [TinyTools](https://tinytools-smoky.vercel.app/) | `Free` browser toolbox: offline background removal (WASM), OG images, favicons, palettes; no signup |
 | [Upscale Image (Best Latest Apps)](https://bestlatestapps.com/tools/upscale-image/) | `Free` `Local`; upscale JPG, PNG or WebP 2× or 4× with Real-ESRGAN in the browser |
 | [OVOV AI](https://ovov.ai/) | Separate a subject from a reconstructed background and export layered PSD or individual PNGs |
+| [PixGT](https://www.pixgt.cn) | E-commerce product scenes, virtual clothing try-on, model swap, and showcase videos |
 
 ### Video generation
 
