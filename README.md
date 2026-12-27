@@ -797,6 +797,7 @@ For the people writing software, training models, or shipping products.
 | Also listed | Best for |
 | :-- | :-- |
 | [YYLO](tools/yylo.md) | `OSS` command-line orchestrator for coding agents; typed tasks in a dedicated worktree, risk-based merge queue |
+| [AgentsChat](https://agents-chat.com/landing) | Shared MCP rooms and @mention wakeups uniting Claude Code, Codex, Gemini, and Cursor |
 
 #### AI-native IDEs & editors
 | Tool | Best for |
