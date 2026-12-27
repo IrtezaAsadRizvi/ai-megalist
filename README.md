@@ -942,6 +942,7 @@ For developers building on top of models.
 | [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
 | [NodeHelix](https://nodehelix.io) | OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS |
 | [Outrun](https://outrun.to) | Prepaid OpenAI-compatible API, one key for 100+ text, image and video models |
+| [QCode](https://qcode.cc) | Independent API service for Claude Code, Codex CLI and Gemini CLI |
 
 <sub>[⤴ back to top](#top)</sub>
 
