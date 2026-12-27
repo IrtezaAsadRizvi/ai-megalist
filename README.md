@@ -380,6 +380,7 @@ Make things - words, images, video, sound.
 | [Coda One](https://www.codaone.ai/) | AI detector with no daily limit or signup; also rewriter, grammar checker and humanizer |
 | [Prompt Generator](https://trypromptgenerator.com) | `Free` Writes prompts in each AI tool's syntax (ChatGPT, Claude, Midjourney, Veo); 10/day without an account |
 | [CareerBldr](https://careerbldr.com) | AI resume and cover letter builder that tailors resumes to each job description |
+| [KI-Lebenslauf](https://ki-lebenslauf.de/) | German cover letter and resume per job posting; takes every statement from your own CV |
 
 #### Marketing / brand voice / SEO
 | Tool | Best for |
