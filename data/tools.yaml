@@ -2122,6 +2122,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-28
+- name: fone.me
+  url: https://www.fone.me
+  cluster: create
+  category: voice
+  subcategory: voice-agents
+  best_for: Personal agent answers your calls and messages, and phones people and businesses for you
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27
 - name: Sesame
   url: https://www.sesame.com
   cluster: create
