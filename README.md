@@ -544,6 +544,7 @@ Make things - words, images, video, sound.
 | [Speechify](tools/speechify.md) | Streaming TTS API (SIMBA 3.5, 48 languages) + voice cloning |
 | [Miragea](https://miragea.ai/) | Voice cloning from a 5–10 s sample; multi-speaker dubbing in 10 languages; free 2,000 chars |
 | [AudioSmith](https://actnow.dev/audiosmith) | Open-source, offline macOS TTS & voice cloning on Apple Silicon |
+| [60db](https://60db.ai) | Voice API for text to speech, speech to text and cloning |
 
 #### Transcription & speech-to-text
 | Tool | Best for |
