@@ -703,6 +703,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [NeverApply](https://neverapply.co) | `Free` tier; job-search agent that tailors your resume and applies with your approval; hosted MCP |
 | [CurlShot](https://curlshot.com) | Screenshot API with hosted MCP: page in, PNG/JPEG/WebP/PDF/video out; 100 free a month |
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
+| [Superaligned](https://github.com/superaligned-to/superaligned) | `OSS` `Local` one memory shared by Claude Code, Codex, Cursor, and other AI tools |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
