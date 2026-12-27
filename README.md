@@ -523,6 +523,7 @@ Make things - words, images, video, sound.
 | [CutVoke](https://github.com/frankShan001/CutVoke) | `OSS` `Local` `Free` Video editor where AI agents edit the same timeline via MCP |
 | [HyperFrames Studio](https://hyperframes.studio) | `Free` HeyGen video editor: edit your clips by asking; captions, transcript cuts, motion graphics |
 | [ClipReap](https://freeaiclipper.com) | `Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions |
+| [ViralMint](https://viralmint.net) | Cuts long videos into captioned shorts on desktop; makes narrated videos from scripts; prepaid |
 
 ### Voice & speech
 
