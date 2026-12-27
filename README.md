@@ -312,6 +312,7 @@ Long-form research with citations, multi-source synthesis, and document groundin
 | [Alfred Scholar](https://www.alfredscholar.com) | Literature review, source-grounded PDF chat and citation-verified LaTeX writing |
 | [EarlyLore](https://earlylore.com/) | Evaluate SaaS ideas against competitors using AI, pricing data and traffic estimates |
 | [Health Vietnam](https://healthvietnam.com/en/ai-agent) | Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP |
+| [FinHot](https://finhot.wangdada8208.xyz/en) | Bilingual EN/ZH financial news summaries, daily briefings, RSS, REST API, and read-only MCP |
 
 ### AI search engines
 
