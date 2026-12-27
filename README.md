@@ -380,6 +380,7 @@ Make things - words, images, video, sound.
 | [Coda One](https://www.codaone.ai/) | AI detector with no daily limit or signup; also rewriter, grammar checker and humanizer |
 | [Prompt Generator](https://trypromptgenerator.com) | `Free` Writes prompts in each AI tool's syntax (ChatGPT, Claude, Midjourney, Veo); 10/day without an account |
 | [CareerBldr](https://careerbldr.com) | AI resume and cover letter builder that tailors resumes to each job description |
+| [KI-Lebenslauf](https://ki-lebenslauf.de/) | German cover letter and resume per job posting; takes every statement from your own CV |
 
 #### Marketing / brand voice / SEO
 | Tool | Best for |
@@ -456,6 +457,7 @@ Make things - words, images, video, sound.
 | [Rao Edits](tools/rao_edits.md) | Reference-image variations, restyles, and AI photo transformations |
 | [TinyTools](https://tinytools-smoky.vercel.app/) | `Free` browser toolbox: offline background removal (WASM), OG images, favicons, palettes; no signup |
 | [Upscale Image (Best Latest Apps)](https://bestlatestapps.com/tools/upscale-image/) | `Free` `Local`; upscale JPG, PNG or WebP 2× or 4× with Real-ESRGAN in the browser |
+| [OVOV AI](https://ovov.ai/) | Separate a subject from a reconstructed background and export layered PSD or individual PNGs |
 
 ### Video generation
 
@@ -484,6 +486,7 @@ Make things - words, images, video, sound.
 | [Rhyvello](https://ai-rap-video-maker.com/) | Paid credits; turns 1–2 photos into a short AI rap video for TikTok/Reels/Shorts |
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
 | [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
+| [Maestro](https://studio.acedata.cloud/maestro) | Make narrated drafts from product briefs and revise by original task ID |
 | [RemakeThat](https://remakethat.com) | Remakes a linked winning video with a fresh script and faceless AI creator |
 | [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
 | [Kleo AI](https://kleooai.com) | Chat-based studio for Seedance, Kling and Wan videos, pictures and voice; price shown first |
@@ -491,6 +494,7 @@ Make things - words, images, video, sound.
 | [ReelStyles](https://reelstyles.com) | Animated explainers and Shorts your coding agent draws in code, rendered locally |
 | [Magi AI Video Generator](https://magiaivideogenerator.com) | MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs |
 | [GenX.art](https://genx.art) | Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs |
+| [Movoa](https://movoa.ai/) | Unlimited AI video generator with sound, multi-take paid plans, and hosted MCP server |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
 
@@ -522,7 +526,9 @@ Make things - words, images, video, sound.
 | [Valmera](https://valmera.io) | Upload existing footage, describe cuts and captions, then revise the preview by chat |
 | [CutVoke](https://github.com/frankShan001/CutVoke) | `OSS` `Local` `Free` Video editor where AI agents edit the same timeline via MCP |
 | [HyperFrames Studio](https://hyperframes.studio) | `Free` HeyGen video editor: edit your clips by asking; captions, transcript cuts, motion graphics |
+| [TranscriptFetch](https://transcriptfetch.com) | Timestamped transcripts of YouTube, TikTok and Instagram videos through an API; 50 free credits |
 | [ClipReap](https://freeaiclipper.com) | `Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions |
+| [ViralMint](https://viralmint.net) | Cuts long videos into captioned shorts on desktop; makes narrated videos from scripts; prepaid |
 | [Karaoke Captions](https://karaokecaptions.com) | `Local` `Free` Animated word-by-word captions made in the browser; video never uploaded |
 
 ### Voice & speech
@@ -545,6 +551,7 @@ Make things - words, images, video, sound.
 | [Speechify](tools/speechify.md) | Streaming TTS API (SIMBA 3.5, 48 languages) + voice cloning |
 | [Miragea](https://miragea.ai/) | Voice cloning from a 5–10 s sample; multi-speaker dubbing in 10 languages; free 2,000 chars |
 | [AudioSmith](https://actnow.dev/audiosmith) | Open-source, offline macOS TTS & voice cloning on Apple Silicon |
+| [60db](https://60db.ai) | Voice API for text to speech, speech to text and cloning |
 
 #### Transcription & speech-to-text
 | Tool | Best for |
@@ -561,6 +568,7 @@ Make things - words, images, video, sound.
 | [Yap](https://yapapp.cc) | `Local`; on-device dictation for Mac and Windows that types into any app, including terminals |
 | [Transcribe Video: To The Text](https://video2text.ttt.so) | iPhone app: files, YouTube/Vimeo links or live voice → transcript with speakers, summary, TXT/DOCX export |
 | [Plainsay](https://plainsay.app) | `OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3 |
+| [Arcmira](https://arcmira.com) | YouTube transcript search and monitoring for AI agents via API or MCP |
 
 #### Real-time conversation & voice agents
 | Tool | Best for |
@@ -575,6 +583,7 @@ Make things - words, images, video, sound.
 | [CallForMe](https://callforme.tel) | Paid per call; MCP/REST API phones US and Canada businesses, waits on hold, returns transcripts |
 | [Workforce Wave](https://www.workforcewave.com) | AI voice receptionist for SMBs; answers calls 24/7, books appointments, captures leads |
 | [Genaya](https://www.genaya.com) | AI receptionist for calls, texts and chats; scheduling, CRM and invoices for service businesses |
+| [fone.me](https://www.fone.me) | Personal agent answers your calls and messages, and phones people and businesses for you |
 
 ### Music generation
 
@@ -629,6 +638,10 @@ Get the day's work done.
 | [Jamie](tools/jamie.md) | Bot-free, EU-friendly |
 | [Gong](tools/gong.md) | Revenue intelligence over sales calls; B2B default |
 
+| Also listed | Best for |
+| :-- | :-- |
+| [Dutify Hub](https://hub.dutify.ai) | Records calls from desktop or phone apps; optional on-device mode |
+
 #### Notes & second-brain
 | Tool | Best for |
 | :-- | :-- |
@@ -643,6 +656,7 @@ Get the day's work done.
 | [Screenpipe](tools/screenpipe.md) | Recall locally captured screen text and audio history; MCP context for AI assistants (source-available) |
 | [AFFiNE](https://affine.pro) | Local-first knowledge base with AI for docs, whiteboards and databases |
 | [Knovum](https://github.com/madebyzan/knovum) | On-device transcription, OCR and cited Q&A over your own notes and files |
+| [Enhanciar](https://enhanciar.in) | Answers from your team's Slack, Gmail, Notion and Drive with sources; drafts follow-ups for approval |
 
 #### Email
 | Tool | Best for |
@@ -651,6 +665,10 @@ Get the day's work done.
 | [Shortwave](tools/shortwave.md) | Gmail front-end with strong AI |
 | [Fyxer](tools/fyxer.md) | AI executive assistant for inbox |
 | [SaneBox](tools/sanebox.md) | AI email triage |
+
+| Also listed | Best for |
+| :-- | :-- |
+| [FirstSales](https://firstsales.io) | AI SDR that researches leads, writes and sends personal cold emails |
 
 #### Scheduling & tasks
 | Tool | Best for |
@@ -699,10 +717,12 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [NeverApply](https://neverapply.co) | `Free` tier; job-search agent that tailors your resume and applies with your approval; hosted MCP |
 | [CurlShot](https://curlshot.com) | Screenshot API with hosted MCP: page in, PNG/JPEG/WebP/PDF/video out; 100 free a month |
 | [No Stairs Please MCP](https://nostairsplease.com/mcp) | `Free` search; MCP server of live-music venues across the US and BC, with booking contacts |
+| [Superaligned](https://github.com/superaligned-to/superaligned) | `OSS` `Local` one memory shared by Claude Code, Codex, Cursor, and other AI tools |
 | [Buddy.Works](https://buddy.works) | Remote MCP server letting coding agents run pipelines, deploy apps and spin up cloud sandboxes |
 | [MimikFlow](https://mimikflow.com) | AI SDR that finds buying-signal leads, follows up across LinkedIn, email, WhatsApp, books meetings |
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 | [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants |
+| [Memory Cloud](https://www.memcloud.app) | Shared cloud memory across Claude Code, Codex, Cursor and other coding agents via MCP |
 
 ### Workflow automation
 
@@ -722,6 +742,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | Also listed | Best for |
 | :-- | :-- |
 | [Xquik](tools/xquik.md) | X data API, MCP, webhooks, and agent workflows |
+| [Taskade](https://www.taskade.com) | Workspace for projects, AI agents and automations; builds a running app from one prompt |
 
 ### Design (UI/UX, graphics, presentations)
 
@@ -768,6 +789,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | Also listed | Best for |
 | :-- | :-- |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | Multi-market quant stock screener, Purged Walk-Forward evaluator, and read-only MCP server |
+| [AION](https://github.com/ztxtech/aion) | Automated time-series forecasting experiments with paired validation and auditable results |
 
 <sub>[⤴ back to top](#top)</sub>
 
@@ -797,6 +819,8 @@ For the people writing software, training models, or shipping products.
 | Also listed | Best for |
 | :-- | :-- |
 | [YYLO](tools/yylo.md) | `OSS` command-line orchestrator for coding agents; typed tasks in a dedicated worktree, risk-based merge queue |
+| [AgentsChat](https://agents-chat.com/landing) | Shared MCP rooms and @mention wakeups uniting Claude Code, Codex, Gemini, and Cursor |
+| [Vesper](https://github.com/Kernel-Hunter/vesper) | `OSS` coding agent for terminal and desktop; diff approval, your API key or local models |
 
 #### AI-native IDEs & editors
 | Tool | Best for |
@@ -865,6 +889,7 @@ For the people writing software, training models, or shipping products.
 | [PolyDraft](https://polydraft.ai) | AI website builder; free to build, paid to publish |
 | [Krut AI](https://krut.ai) | Plain-English prompt to Next.js app with sign-in, Postgres and custom domain |
 | [a7S Builder](https://builder.a7s.ai) | `OSS` `Free` Wish-driven Cloudflare Workers AI app builder with D1, R2, auth, and payments |
+| [NoCoder](https://nocoder.codes) | Describe a web app; get a browser-tested full-stack build with downloadable code |
 
 ### Local & open-source model runners
 
@@ -932,8 +957,11 @@ For developers building on top of models.
 | [Atlara](https://atlara.ai) | Local-first OpenAI-compatible API; open models on your computer, cloud models on one key |
 | [Agnost AI](https://agnost.ai) | Evals for production AI agents, judged on real conversations and run in CI |
 | [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
+| [MixAI](https://imixai.xyz) | Compare group pricing for each model before calling its OpenAI-compatible endpoint |
 | [NodeHelix](https://nodehelix.io) | OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS |
+| [Hopscotch](https://hopscotchlabs.ai) | OpenAI-compatible LLM router; 500+ models from many providers on one API key |
 | [Outrun](https://outrun.to) | Prepaid OpenAI-compatible API, one key for 100+ text, image and video models |
+| [QCode](https://qcode.cc) | Independent API service for Claude Code, Codex CLI and Gemini CLI |
 
 <sub>[⤴ back to top](#top)</sub>
 
