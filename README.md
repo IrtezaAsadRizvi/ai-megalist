@@ -749,6 +749,7 @@ Connect apps and trigger AI in multi-step pipelines.
 | :-- | :-- |
 | [Xquik](tools/xquik.md) | X data API, MCP, webhooks, and agent workflows |
 | [Taskade](https://www.taskade.com) | Workspace for projects, AI agents and automations; builds a running app from one prompt |
+| [traxy](https://traxy.ai) | AI GTM engine for B2B teams; find B2B leads, ICP prospecting MCP, LinkedIn/email outbound |
 
 ### Design (UI/UX, graphics, presentations)
 

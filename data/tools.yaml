@@ -3306,6 +3306,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-23
+- name: traxy
+  url: https://traxy.ai
+  cluster: work
+  category: workflow-automation
+  best_for: AI GTM engine for B2B teams; find B2B leads, ICP prospecting MCP, LinkedIn/email outbound
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
 - name: Figma + Figma Make
   url: https://www.figma.com
   cluster: work
