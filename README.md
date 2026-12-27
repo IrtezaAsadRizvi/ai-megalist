@@ -944,6 +944,7 @@ For developers building on top of models.
 | [Kunavo](https://kunavo.com) | Prepaid model API with client-specific key groups and monthly usage exports |
 | [MixAI](https://imixai.xyz) | Compare group pricing for each model before calling its OpenAI-compatible endpoint |
 | [NodeHelix](https://nodehelix.io) | OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS |
+| [Hopscotch](https://hopscotchlabs.ai) | OpenAI-compatible LLM router; 500+ models from many providers on one API key |
 | [Outrun](https://outrun.to) | Prepaid OpenAI-compatible API, one key for 100+ text, image and video models |
 | [QCode](https://qcode.cc) | Independent API service for Claude Code, Codex CLI and Gemini CLI |
 
