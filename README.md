@@ -531,6 +531,7 @@ Make things - words, images, video, sound.
 | [ClipReap](https://freeaiclipper.com) | `Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions |
 | [ViralMint](https://viralmint.net) | Cuts long videos into captioned shorts on desktop; makes narrated videos from scripts; prepaid |
 | [Karaoke Captions](https://karaokecaptions.com) | `Local` `Free` Animated word-by-word captions made in the browser; video never uploaded |
+| [VideoTranslator.org](https://videotranslator.org) | Translate and dub videos up to 2 hours across 31 languages; pay-as-you-go from $2 |
 
 ### Voice & speech
 
