@@ -871,6 +871,7 @@ For the people writing software, training models, or shipping products.
 | [PolyDraft](https://polydraft.ai) | AI website builder; free to build, paid to publish |
 | [Krut AI](https://krut.ai) | Plain-English prompt to Next.js app with sign-in, Postgres and custom domain |
 | [a7S Builder](https://builder.a7s.ai) | `OSS` `Free` Wish-driven Cloudflare Workers AI app builder with D1, R2, auth, and payments |
+| [NoCoder](https://nocoder.codes) | Describe a web app; get a browser-tested full-stack build with downloadable code |
 
 ### Local & open-source model runners
 
