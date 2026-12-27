@@ -895,6 +895,7 @@ For the people writing software, training models, or shipping products.
 | [Krut AI](https://krut.ai) | Plain-English prompt to Next.js app with sign-in, Postgres and custom domain |
 | [a7S Builder](https://builder.a7s.ai) | `OSS` `Free` Wish-driven Cloudflare Workers AI app builder with D1, R2, auth, and payments |
 | [NoCoder](https://nocoder.codes) | Describe a web app; get a browser-tested full-stack build with downloadable code |
+| [Seele AI](https://www.seeles.ai/) | Build games from prompts and playtest changes to controls and levels in the browser |
 
 ### Local & open-source model runners
 
