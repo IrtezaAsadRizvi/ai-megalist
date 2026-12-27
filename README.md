@@ -819,6 +819,7 @@ For the people writing software, training models, or shipping products.
 | :-- | :-- |
 | [YYLO](tools/yylo.md) | `OSS` command-line orchestrator for coding agents; typed tasks in a dedicated worktree, risk-based merge queue |
 | [AgentsChat](https://agents-chat.com/landing) | Shared MCP rooms and @mention wakeups uniting Claude Code, Codex, Gemini, and Cursor |
+| [Vesper](https://github.com/Kernel-Hunter/vesper) | `OSS` coding agent for terminal and desktop; diff approval, your API key or local models |
 
 #### AI-native IDEs & editors
 | Tool | Best for |
