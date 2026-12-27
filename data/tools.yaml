@@ -404,6 +404,26 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-27
+- name: Alfred Scholar
+  url: https://www.alfredscholar.com
+  cluster: think
+  category: research
+  best_for: Literature review, source-grounded PDF chat and citation-verified LaTeX writing
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
+- name: EarlyLore
+  url: https://earlylore.com/
+  cluster: think
+  category: research
+  best_for: Evaluate SaaS ideas against competitors using AI, pricing data and traffic estimates
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-14
 - name: You.com
   url: https://you.com
   cluster: think
@@ -529,6 +549,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-04
+- name: Shortlist SaaS
+  url: https://shortlistsaas.com
+  cluster: think
+  category: ai-search
+  best_for: Describe a software need; get SaaS products ranked by an AI fit score
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-13
 - name: Perplexity Comet
   url: https://www.perplexity.ai/comet
   cluster: think
@@ -887,6 +917,18 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-29
+- name: KI-Lebenslauf
+  url: https://ki-lebenslauf.de/
+  cluster: create
+  category: writing
+  subcategory: long-form
+  best_for: German cover letter and resume per job posting; takes every statement from your own CV
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: Midjourney
   url: https://docs.midjourney.com
   cluster: create
@@ -1264,6 +1306,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: OVOV AI
+  url: https://ovov.ai/
+  cluster: create
+  category: image-editing
+  best_for: Separate a subject from a reconstructed background and export layered PSD or individual PNGs
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
 - name: Veo 3.1 (Google)
   url: https://deepmind.google/technologies/veo
   cluster: create
@@ -1352,6 +1404,17 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+- name: Maestro
+  url: https://studio.acedata.cloud/maestro
+  cluster: create
+  category: video-generation
+  best_for: Make narrated drafts from product briefs and revise by original task ID
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Hailuo (MiniMax)
   url: https://hailuoai.com
   cluster: create
@@ -1513,6 +1576,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: SpokesX
+  url: https://www.spokesx.com
+  cluster: create
+  category: video-generation
+  best_for: AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
 - name: Kleo AI
   url: https://kleooai.com
   cluster: create
@@ -1766,6 +1840,72 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-12
+- name: TranscriptFetch
+  url: https://transcriptfetch.com
+  cluster: create
+  category: video-editing
+  best_for: Timestamped transcripts of YouTube, TikTok and Instagram videos through an API; 50 free credits
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-19
+- name: ClipReap
+  url: https://freeaiclipper.com
+  cluster: create
+  category: video-editing
+  best_for: "`Free` Browser AI clipper turning long videos into 9:16 shorts with full-frame layouts and captions"
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-14
+- name: ViralMint
+  url: https://viralmint.net
+  cluster: create
+  category: video-editing
+  best_for: Cuts long videos into captioned shorts on desktop; makes narrated videos from scripts; prepaid
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
+- name: Karaoke Captions
+  url: https://karaokecaptions.com
+  cluster: create
+  category: video-editing
+  best_for: "`Local` `Free` Animated word-by-word captions made in the browser; video never uploaded"
+  tags:
+    - freemium
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
+- name: VideoTranslator.org
+  url: https://videotranslator.org
+  cluster: create
+  category: video-editing
+  best_for: "Translate and dub videos up to 2 hours across 31 languages; pay-as-you-go from $2"
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
+- name: Marly Studio
+  url: https://marly.studio/
+  cluster: create
+  category: video-editing
+  best_for: Finds stream highlights with reasons and exports captioned vertical clips
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
@@ -2070,6 +2210,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-28
+- name: fone.me
+  url: https://www.fone.me
+  cluster: create
+  category: voice
+  subcategory: voice-agents
+  best_for: Personal agent answers your calls and messages, and phones people and businesses for you
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27
 - name: Sesame
   url: https://www.sesame.com
   cluster: create
@@ -2097,6 +2248,17 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+  - name: HearYou Voice
+  url: https://gethearyou.com
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: Offline dictation on Windows that types at the cursor
+  tags: [paid, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
 - name: Suno Bark
   url: https://github.com/suno-ai/bark
   cluster: create
@@ -2138,6 +2300,30 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-08
+- name: Arcmira
+  url: https://arcmira.com
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: YouTube transcript search and monitoring for AI agents via API or MCP
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
+- name: cv.cm Speech to Text
+  url: https://cv.cm/en/speech-to-text/
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: "`Free` `Local`; in-browser Whisper for audio or video files; exports TXT, SRT, VTT"
+  tags:
+    - free
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: CharaVox
   url: https://charavox.com
   cluster: create
@@ -2639,6 +2825,17 @@
   tier: top
   last_verified: 2026-11-18
   order: 90
+- name: Dutify Hub
+  url: https://hub.dutify.ai
+  cluster: work
+  category: productivity
+  subcategory: meeting-notes
+  best_for: Records calls from desktop or phone apps; optional on-device mode
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: ChatGPT Operator / Agent
   url: https://openai.com/index/introducing-operator
   cluster: work
@@ -2820,6 +3017,19 @@
   tier: listed
   last_verified: 2026-11-18
   order: 160
+- name: Superaligned
+  url: https://github.com/superaligned-to/superaligned
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` one memory shared by Claude Code, Codex, Cursor, and other AI tools"
+  tags:
+    - freemium
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
 - name: Mnemoverse
   url: https://mnemoverse.com
   cluster: work
@@ -2943,6 +3153,39 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-04
+- name: ClickHouse Loom
+  url: https://github.com/ClickHouse/loom
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes"
+  tags:
+    - free
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
+- name: Eventtia MCP
+  url: https://www.eventtia.com/mcp-server/
+  cluster: work
+  category: agents
+  best_for: Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-16
+- name: Memory Cloud
+  url: https://www.memcloud.app
+  cluster: work
+  category: agents
+  best_for: Shared cloud memory across Claude Code, Codex, Cursor and other coding agents via MCP
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-24
 - name: n8n
   url: https://docs.n8n.io
   cluster: work
@@ -3053,6 +3296,26 @@
   tier: top
   last_verified: 2026-11-18
   order: 90
+- name: Taskade
+  url: https://www.taskade.com
+  cluster: work
+  category: workflow-automation
+  best_for: Workspace for projects, AI agents and automations; builds a running app from one prompt
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-23
+- name: traxy
+  url: https://traxy.ai
+  cluster: work
+  category: workflow-automation
+  best_for: AI GTM engine for B2B teams; find B2B leads, ICP prospecting MCP, LinkedIn/email outbound
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
 - name: Figma + Figma Make
   url: https://www.figma.com
   cluster: work
@@ -3261,6 +3524,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-10
+- name: Hang a Masterpiece
+  url: https://hangamasterpiece.com
+  cluster: work
+  category: design
+  best_for: Picks public-domain paintings, sizes and frames for your wall from a room photo
+  tags:
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
 - name: Julius
   url: https://julius.ai
   cluster: work
@@ -3379,6 +3653,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-26
+- name: AION
+  url: https://github.com/ztxtech/aion
+  cluster: work
+  category: data
+  best_for: Automated time-series forecasting experiments with paired validation and auditable results
+  tags: [free, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
 - name: AutoCat
   url: https://autocatsol.com/
   cluster: work
@@ -3784,6 +4068,44 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
+- name: AgentsChat
+  url: https://agents-chat.com/landing
+  cluster: build
+  category: coding
+  subcategory: terminal-agents
+  best_for: Shared MCP rooms and @mention wakeups uniting Claude Code, Codex, Gemini, and Cursor
+  tags: [free, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27
+- name: Vesper
+  url: https://github.com/Kernel-Hunter/vesper
+  cluster: build
+  category: coding
+  subcategory: terminal-agents
+  best_for: "`OSS` coding agent for terminal and desktop; diff approval, your API key or local models"
+  tags:
+    - free
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
+- name: Superagent
+  url: https://superagent.computer
+  cluster: build
+  category: coding
+  subcategory: terminal-agents
+  best_for: "`OSS` desktop app running Claude Code, Codex and Antigravity in parallel git worktrees"
+  tags:
+    - free
+    - oss
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
 - name: Cline
   url: https://cline.bot
   cluster: build
@@ -3956,6 +4278,46 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-24
+- name: Krut AI
+  url: https://krut.ai
+  cluster: build
+  category: app-builders
+  best_for: Plain-English prompt to Next.js app with sign-in, Postgres and custom domain
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
+- name: a7S Builder
+  url: https://builder.a7s.ai
+  cluster: build
+  category: app-builders
+  best_for: "`OSS` `Free` Wish-driven Cloudflare Workers AI app builder with D1, R2, auth, and payments"
+  tags: [free, oss]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-16
+- name: NoCoder
+  url: https://nocoder.codes
+  cluster: build
+  category: app-builders
+  best_for: Describe a web app; get a browser-tested full-stack build with downloadable code
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-25
+- name: Seele AI
+  url: https://www.seeles.ai/
+  cluster: build
+  category: app-builders
+  best_for: Build games from prompts and playtest changes to controls and levels in the browser
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Ollama
   url: https://ollama.com
   cluster: build
@@ -4441,6 +4803,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-03
+- name: RawModels
+  url: https://www.rawmodels.ai/
+  cluster: build
+  category: model-apis
+  best_for: Use GLM Raw or DeepSeek Flash in Claude Code with separate cached input pricing
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
 - name: Vectoree
   url: https://vectoree.ai
   cluster: build
@@ -4474,6 +4847,59 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-12
+- name: Agnost AI
+  url: https://agnost.ai
+  cluster: build
+  category: model-apis
+  best_for: Evals for production AI agents, judged on real conversations and run in CI
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
+- name: Kunavo
+  url: https://kunavo.com
+  cluster: build
+  category: model-apis
+  best_for: Prepaid model API with client-specific key groups and monthly usage exports
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-20
+- name: MixAI
+  url: https://imixai.xyz
+  cluster: build
+  category: model-apis
+  best_for: Compare group pricing for each model before calling its OpenAI-compatible endpoint
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
+- name: NodeHelix
+  url: https://nodehelix.io
+  cluster: build
+  category: model-apis
+  best_for: OpenAI-compatible API for DeepSeek, Seedance and Seedream; prepaid in rupiah via QRIS
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-18
+- name: Hopscotch
+  url: https://hopscotchlabs.ai
+  cluster: build
+  category: model-apis
+  best_for: OpenAI-compatible LLM router; 500+ models from many providers on one API key
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
 - name: Nomi
   url: https://nomi.ai
   cluster: life
@@ -4718,6 +5144,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-11-28
+- name: ReelStyles
+  url: https://reelstyles.com
+  cluster: create
+  category: video-generation
+  best_for: Animated explainers and Shorts your coding agent draws in code, rendered locally
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
 - name: Knovum
   url: https://github.com/madebyzan/knovum
   cluster: work
@@ -4732,3 +5169,155 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-07
+- name: Enhanciar
+  url: https://enhanciar.in
+  cluster: work
+  category: productivity
+  subcategory: notes
+  best_for: Answers from your team's Slack, Gmail, Notion and Drive with sources; drafts follow-ups for approval
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
+- name: Magi AI Video Generator
+  url: https://magiaivideogenerator.com
+  cluster: create
+  category: video-generation
+  best_for: MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
+
+- name: GenX.art
+  url: https://genx.art
+  cluster: create
+  category: video-generation
+  best_for: Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-17
+- name: Movoa
+  url: https://movoa.ai/
+  cluster: create
+  category: video-generation
+  best_for: Unlimited AI video generator with sound, multi-take paid plans, and hosted MCP server
+  tags: [freemium]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-26
+
+- name: MakeAIVideo
+  url: https://makeaivideo.ai
+  cluster: create
+  category: video-generation
+  best_for: Agents make finished videos over MCP, with script, voiceover, captions and music; auto-posts to socials
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
+
+- name: Outrun
+  url: https://outrun.to
+  cluster: build
+  category: model-apis
+  best_for: Prepaid OpenAI-compatible API, one key for 100+ text, image and video models
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
+- name: QCode
+  url: https://qcode.cc
+  cluster: build
+  category: model-apis
+  best_for: Independent API service for Claude Code, Codex CLI and Gemini CLI
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-24
+
+- name: Health Vietnam
+  url: https://healthvietnam.com/en/ai-agent
+  cluster: think
+  category: research
+  best_for: Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP
+  tags:
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-15
+
+- name: 60db
+  url: https://60db.ai
+  cluster: create
+  category: voice
+  subcategory: tts
+  best_for: Voice API for text to speech, speech to text and cloning
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27
+
+- name: FirstSales
+  url: https://firstsales.io
+  cluster: work
+  category: productivity
+  subcategory: email
+  best_for: AI SDR that researches leads, writes and sends personal cold emails
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27
+
+- name: Fruit AI Relay
+  url: https://www.cscxigua.com
+  cluster: build
+  category: model-apis
+  best_for: Pay-as-you-go API relay; one key for Claude, GPT, Gemini and DeepSeek, OpenAI- and Anthropic-compatible
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
+
+- name: PixGT
+  url: https://www.pixgt.cn
+  cluster: create
+  category: image-editing
+  best_for: E-commerce product scenes, virtual clothing try-on, model swap, and showcase videos
+  tags:
+    - freemium
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-22
+
+- name: FinHot
+  url: https://finhot.wangdada8208.xyz/en
+  cluster: think
+  category: research
+  best_for: Bilingual EN/ZH financial news summaries, daily briefings, RSS, REST API, and read-only MCP
+  tags: [free]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-21
