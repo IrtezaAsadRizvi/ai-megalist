@@ -495,6 +495,7 @@ Make things - words, images, video, sound.
 | [Magi AI Video Generator](https://magiaivideogenerator.com) | MAGI-2, Veo 3.1, Kling 4.0, Seedance 2.5 and Wan 3.0; $4.90+ permanent packs |
 | [GenX.art](https://genx.art) | Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs |
 | [Movoa](https://movoa.ai/) | Unlimited AI video generator with sound, multi-take paid plans, and hosted MCP server |
+| [MakeAIVideo](https://makeaivideo.ai) | Agents make finished videos over MCP, with script, voiceover, captions and music; auto-posts to socials |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
 
