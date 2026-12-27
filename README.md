@@ -634,6 +634,10 @@ Get the day's work done.
 | [Jamie](tools/jamie.md) | Bot-free, EU-friendly |
 | [Gong](tools/gong.md) | Revenue intelligence over sales calls; B2B default |
 
+| Also listed | Best for |
+| :-- | :-- |
+| [Dutify Hub](https://hub.dutify.ai) | Records calls from desktop or phone apps; optional on-device mode |
+
 #### Notes & second-brain
 | Tool | Best for |
 | :-- | :-- |
