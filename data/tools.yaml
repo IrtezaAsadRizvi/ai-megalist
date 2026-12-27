@@ -5148,3 +5148,16 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-27
+
+- name: FirstSales
+  url: https://firstsales.io
+  cluster: work
+  category: productivity
+  subcategory: email
+  best_for: AI SDR that researches leads, writes and sends personal cold emails
+  tags:
+    - paid
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-27

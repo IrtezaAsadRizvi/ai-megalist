@@ -664,6 +664,10 @@ Get the day's work done.
 | [Fyxer](tools/fyxer.md) | AI executive assistant for inbox |
 | [SaneBox](tools/sanebox.md) | AI email triage |
 
+| Also listed | Best for |
+| :-- | :-- |
+| [FirstSales](https://firstsales.io) | AI SDR that researches leads, writes and sends personal cold emails |
+
 #### Scheduling & tasks
 | Tool | Best for |
 | :-- | :-- |
