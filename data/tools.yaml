@@ -5253,13 +5253,13 @@
   url: https://healthvietnam.com/en/ai-agent
   cluster: think
   category: research
-  best_for: Evidence-based 15-language health reference, 41 clinical calculators, 5 agent skills, and zero-auth Remote MCP
+  best_for: Evidence-based 15-language health reference, 60 clinical calculators, 52 health quizzes, 5 agent skills, and zero-auth Remote MCP
   tags:
     - free
   maker_submitted: true
   added_via: pr
   tier: listed
-  last_verified: 2026-12-15
+  last_verified: 2026-12-28
 
 - name: 60db
   url: https://60db.ai
