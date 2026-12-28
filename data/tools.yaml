@@ -1906,6 +1906,19 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-21
+- name: MakersMCP
+  url: https://makersmcp.com
+  cluster: create
+  category: video-editing
+  best_for: "`OSS` `Local` `Free` MCP server for AI assistants: launch films from websites, captions, reframing, brand kits, screenshots"
+  tags:
+    - freemium
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-28
 - name: AudioSmith
   url: https://actnow.dev/audiosmith
   cluster: create
@@ -2248,7 +2261,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
