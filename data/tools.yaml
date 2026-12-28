@@ -2221,6 +2221,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-27
+- name: Sophiie AI
+  url: https://www.sophiie.ai
+  cluster: create
+  category: voice
+  subcategory: voice-agents
+  best_for: AI receptionist and office manager for trades; calls, quoting, scheduling, Xero/QuickBooks sync
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-28
 - name: Sesame
   url: https://www.sesame.com
   cluster: create
@@ -2248,7 +2259,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
