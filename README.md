@@ -663,6 +663,7 @@ Get the day's work done.
 | [AFFiNE](https://affine.pro) | Local-first knowledge base with AI for docs, whiteboards and databases |
 | [Knovum](https://github.com/madebyzan/knovum) | On-device transcription, OCR and cited Q&A over your own notes and files |
 | [Enhanciar](https://enhanciar.in) | Answers from your team's Slack, Gmail, Notion and Drive with sources; drafts follow-ups for approval |
+| [Nuttle](https://nuttle.dev/en/) | `OSS` `Local` Searchable library of posts, chats and videos you read; AI answers cite originals |
 
 #### Email
 | Tool | Best for |
