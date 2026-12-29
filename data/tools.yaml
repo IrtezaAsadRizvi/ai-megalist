@@ -2248,7 +2248,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
@@ -5334,3 +5334,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-13
+
+- name: MySky
+  url: https://github.com/MINT-SJTU/MySky
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` `Free` Full-duplex 9B desktop GUI agent with on-device voice interruption and local safety guard"
+  tags:
+    - free
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-29
