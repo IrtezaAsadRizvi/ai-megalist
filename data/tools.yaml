@@ -2248,7 +2248,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
@@ -3186,6 +3186,19 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-24
+- name: OpenClaw Easy
+  url: https://openclaw-easy.com
+  cluster: work
+  category: agents
+  best_for: "`OSS` `Local` `Free` Runs the OpenClaw agent on your computer; answers in WhatsApp, Telegram, Slack and Discord"
+  tags:
+    - freemium
+    - oss
+    - local
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-29
 - name: n8n
   url: https://docs.n8n.io
   cluster: work
