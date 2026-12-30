@@ -2248,7 +2248,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
@@ -5225,6 +5225,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-22
+
+- name: Looptake
+  url: https://looptake.com
+  cluster: create
+  category: video-generation
+  best_for: "`OSS` `Local`; AI video studio with every Higgsfield feature; self-host with your own keys or local models"
+  tags: [freemium, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-30
 
 - name: Outrun
   url: https://outrun.to
