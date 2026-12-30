@@ -498,7 +498,7 @@ Make things - words, images, video, sound.
 | [GenX.art](https://genx.art) | Veo 3.1, Kling 4.0, Wan, Hailuo, 8K RGBA PNGs and audio; pay-as-you-go packs |
 | [Movoa](https://movoa.ai/) | Unlimited AI video generator with sound, multi-take paid plans, and hosted MCP server |
 | [MakeAIVideo](https://makeaivideo.ai) | Agents make finished videos over MCP, with script, voiceover, captions and music; auto-posts to socials |
-| [Looptake](https://looptake.com) | `OSS` `Local`; AI video studio with every Higgsfield feature; self-host with your own keys or local models |
+| [Looptake](https://looptake.com) | `OSS` `Local`; AI video studio with every Higgsfield feature; self-hosted with your keys or local models |
 
 > ⚠️ **Heads up:** OpenAI's Sora consumer apps shut down on **2026-04-26**, and the API followed on **2026-09-24**.
 

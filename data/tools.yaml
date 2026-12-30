@@ -5230,7 +5230,7 @@
   url: https://looptake.com
   cluster: create
   category: video-generation
-  best_for: "`OSS` `Local`; AI video studio with every Higgsfield feature; self-host with your own keys or local models"
+  best_for: "`OSS` `Local`; AI video studio with every Higgsfield feature; self-hosted with your keys or local models"
   tags: [freemium, oss, local]
   maker_submitted: true
   added_via: pr
