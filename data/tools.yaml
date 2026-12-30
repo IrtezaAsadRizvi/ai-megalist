@@ -2221,6 +2221,18 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-27
+- name: SmartCall
+  url: https://qidiangk.com
+  cluster: create
+  category: voice
+  subcategory: voice-agents
+  best_for: "`OSS` AI call center with SIP, outbound dialing, seats and knowledge tools"
+  tags:
+    - oss
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-30
 - name: Sesame
   url: https://www.sesame.com
   cluster: create
@@ -2248,7 +2260,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
