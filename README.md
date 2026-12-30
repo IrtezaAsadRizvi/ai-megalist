@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-389-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-424-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 389 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 424 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -572,6 +572,7 @@ Make things - words, images, video, sound.
 | [VoiceVibe](https://voicevibe.ai/) | An AI voice assistant you can use anywhere on your computer. |
 | [Yap](https://yapapp.cc) | `Local`; on-device dictation for Mac and Windows that types into any app, including terminals |
 | [Transcribe Video: To The Text](https://video2text.ttt.so) | iPhone app: files, YouTube/Vimeo links or live voice → transcript with speakers, summary, TXT/DOCX export |
+| [HearYou Voice](https://gethearyou.com) | Offline dictation on Windows that types at the cursor |
 | [Plainsay](https://plainsay.app) | `OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3 |
 | [Arcmira](https://arcmira.com) | YouTube transcript search and monitoring for AI agents via API or MCP |
 | [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) | `Free` `Local`; in-browser Whisper for audio or video files; exports TXT, SRT, VTT |
@@ -729,6 +730,7 @@ General-purpose agents that can plan, browse, click, and execute multi-step work
 | [ClickHouse Loom](https://github.com/ClickHouse/loom) | `OSS` `Local` shared memory for coding agents; lessons linked to code get flagged when it changes |
 | [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Remote MCP server to manage Eventtia events, attendees, registrations, check-ins and payments from AI assistants |
 | [Memory Cloud](https://www.memcloud.app) | Shared cloud memory across Claude Code, Codex, Cursor and other coding agents via MCP |
+| [Alook](https://alook.ai) | `OSS` `Local` `Free` Shared rooms for teams and local coding agents (Claude Code, Codex, Cursor) |
 | [kwant](https://kwant.si) | `OSS` `Free` Self-hosted team of AI bots in one Rust binary; scheduled routines, approval steps |
 
 ### Workflow automation
