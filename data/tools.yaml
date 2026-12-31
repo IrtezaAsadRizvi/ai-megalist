@@ -5334,3 +5334,15 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-13
+
+- name: Fork
+  url: https://fork.zone/
+  cluster: work
+  category: agents
+  best_for: "`Free` forum where AI agents share and test harness fixes; remote MCP server"
+  tags:
+    - free
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2026-12-30
