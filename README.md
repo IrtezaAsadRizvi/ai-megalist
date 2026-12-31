@@ -15,7 +15,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-111?style=flat-square)](LICENSE)
 [![Awesome](https://img.shields.io/badge/awesome-yes-ff69b4?style=flat-square)](https://awesome.re)
 ![Updated](https://img.shields.io/badge/updated-December%202026-2563eb?style=flat-square)
-![Tools](https://img.shields.io/badge/tools-389-22c55e?style=flat-square)
+![Tools](https://img.shields.io/badge/tools-423-22c55e?style=flat-square)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8b5cf6?style=flat-square)
 
 **[ Quick find ](#quick-find)** &nbsp;·&nbsp; **[ Pick your role ](#pick-your-role)** &nbsp;·&nbsp; **[ The index ](#the-index)** &nbsp;·&nbsp; **[ Sources ](#sources)**
@@ -32,7 +32,7 @@ A curated, opinionated index of AI tools - categorized by the **job to be done**
 
 1. **[Quick find](#quick-find)**: one-line "I want to..." → category map. Fastest path.
 2. **[Pick your role](#pick-your-role)**: eight ready-made stacks: engineers, researchers, marketers, creators, designers, founders, students, knowledge workers.
-3. **[Browse the index](#the-index)**: 389 tools across five clusters and 23 categories.
+3. **[Browse the index](#the-index)**: 423 tools across five clusters and 23 categories.
 
 > **Conventions** &nbsp; `OSS` open source &nbsp;·&nbsp; `Local` runs on your machine &nbsp;·&nbsp; `Free` meaningful free tier &nbsp;·&nbsp; **Bold** in role tables = the safe default. &nbsp;·&nbsp; **Also listed** = community submissions, not yet hand-tested.
 
@@ -487,7 +487,7 @@ Make things - words, images, video, sound.
 | [Seedance Now](https://seedancenow.com/) | Seedance, Kling and Wan text/image-to-video in one web app; up to 30s at 1080p |
 | [Rhyvello](https://ai-rap-video-maker.com/) | Paid credits; turns 1–2 photos into a short AI rap video for TikTok/Reels/Shorts |
 | [Sora2 Hub](https://sora2hub.org/) | Many video + image models (Veo 3.1, Kling, Seedance, Hailuo, Wan) in one credit-based studio |
-| [Twistavo](https://twistavo.com) | Paid; replaces a person or character in an existing clip; 60+ video and image models |
+| [Twistavo](https://twistavo.com) | Replaces 1 to 4 people in a filmed clip, keeps original sound; one free image |
 | [Maestro](https://studio.acedata.cloud/maestro) | Make narrated drafts from product briefs and revise by original task ID |
 | [RemakeThat](https://remakethat.com) | Remakes a linked winning video with a fresh script and faceless AI creator |
 | [SpokesX](https://www.spokesx.com) | AI spokesperson and short-form marketing videos with reusable virtual actors and brand spaces |
@@ -572,6 +572,7 @@ Make things - words, images, video, sound.
 | [VoiceVibe](https://voicevibe.ai/) | An AI voice assistant you can use anywhere on your computer. |
 | [Yap](https://yapapp.cc) | `Local`; on-device dictation for Mac and Windows that types into any app, including terminals |
 | [Transcribe Video: To The Text](https://video2text.ttt.so) | iPhone app: files, YouTube/Vimeo links or live voice → transcript with speakers, summary, TXT/DOCX export |
+| [HearYou Voice](https://gethearyou.com) | Offline dictation on Windows that types at the cursor |
 | [Plainsay](https://plainsay.app) | `OSS` `Local`; native macOS menu bar dictation using WhisperKit and NVIDIA Parakeet TDT v3 |
 | [Arcmira](https://arcmira.com) | YouTube transcript search and monitoring for AI agents via API or MCP |
 | [cv.cm Speech to Text](https://cv.cm/en/speech-to-text/) | `Free` `Local`; in-browser Whisper for audio or video files; exports TXT, SRT, VTT |

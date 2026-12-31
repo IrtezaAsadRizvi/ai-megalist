@@ -1556,14 +1556,14 @@
   url: https://twistavo.com
   cluster: create
   category: video-generation
-  best_for: Paid; replaces a person or character in an existing clip; 60+ video and image models
+  best_for: Replaces 1 to 4 people in a filmed clip, keeps original sound; one free image
   tags:
     - paid
   maker_submitted: true
   added_via: pr
   pr: 80
   tier: listed
-  last_verified: 2026-11-18
+  last_verified: 2026-12-31
   order: 200
 - name: RemakeThat
   url: https://remakethat.com
@@ -2248,7 +2248,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
