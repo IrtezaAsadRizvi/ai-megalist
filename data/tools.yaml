@@ -2300,6 +2300,17 @@
   added_via: pr
   tier: listed
   last_verified: 2026-12-08
+- name: VoxtMini
+  url: https://actnow.dev/voxtmini
+  cluster: create
+  category: voice
+  subcategory: transcription
+  best_for: Mac dictation into any app, with translate and rewrite; English, Chinese and Japanese
+  tags: [free, oss, local]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2027-01-02
 - name: Arcmira
   url: https://arcmira.com
   cluster: create
