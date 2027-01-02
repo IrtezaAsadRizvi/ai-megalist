@@ -5226,6 +5226,17 @@
   tier: listed
   last_verified: 2026-12-22
 
+- name: GenPlenty
+  url: https://genplenty.com
+  cluster: create
+  category: video-generation
+  best_for: Animate product photos with motion prompts and preview credit costs across video models
+  tags: [paid]
+  maker_submitted: true
+  added_via: pr
+  tier: listed
+  last_verified: 2027-01-02
+
 - name: Outrun
   url: https://outrun.to
   cluster: build
