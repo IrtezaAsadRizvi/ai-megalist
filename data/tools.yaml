@@ -2248,7 +2248,7 @@
   tier: listed
   last_verified: 2026-11-18
   order: 70
-  - name: HearYou Voice
+- name: HearYou Voice
   url: https://gethearyou.com
   cluster: create
   category: voice
